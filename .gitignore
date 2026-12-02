@@ -69,3 +69,38 @@ _ceat_*_backup*/
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Temporary branding reports
+/CEAT_branding_audit.txt
+/CEAT_color_audit.txt
+/CEAT_remaining_purple_review.txt
+/CEAT_residual_color_diff.txt
+/CEAT_residual_color_skipped.txt
+
+# Windows application shortcuts
+*.lnk
+
+# Local backup folders
+/_ceat_*_backup*/
+
+
+# Legacy launchers and shortcuts
+/Apollo App.lnk
+/Run_Apollo_GUI.bat
+/Run_Postgres_Phase5_Setup.bat
+
+# Unnecessary local files
+/26.1.2
+/read-only
+/persist.json
+
+# Legacy documentation
+/docs/Apollo_*
+/docs/~$*
+
+# Temporary branding reports
+/CEAT_branding_audit.txt
+/CEAT_color_audit.txt
+/CEAT_remaining_purple_review.txt
+/CEAT_residual_color_diff.txt
+/CEAT_residual_color_skipped.txt

@@ -1,6 +1,6 @@
 {
   "manifest_version": "1.0",
-  "release_id": "Apollo-2026.08-RC1",
+  "release_id": "CEAT-1.0.0-offline",
   "release_state": "release-candidate",
   "config_contract_version": "1.2",
   "runtime_policy": "external",
