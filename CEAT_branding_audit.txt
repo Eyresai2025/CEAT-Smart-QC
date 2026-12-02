@@ -1,0 +1,2385 @@
+
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 57
+Line       : from src.UI.apollo_ui_feedback import show_apollo_message as show_apollo_standard_message
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 150
+Line       : APOLLO_DIALOG_STYLE = """
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 193
+Line       : def show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 203
+Line       :     """Show a compact, readable Apollo-themed standard message box."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 204
+Line       :     return show_apollo_standard_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 215
+Line       : class ApolloNoteDialog(QDialog):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 230
+Line       :         self.setStyleSheet(APOLLO_DIALOG_STYLE)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 411
+Line       :         self.component_combo.setToolTip("Filter alarms by the originating Apollo component.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 749
+Line       :         show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 885
+Line       :         note, ok = ApolloNoteDialog.get_note(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 899
+Line       :         note, ok = ApolloNoteDialog.get_note(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 908
+Line       :             show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 913
+Line       :         reply = show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 947
+Line       :         show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 958
+Line       :         show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 988
+Line       :             show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 1006
+Line       :         show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 1013
+Line       :             show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 1022
+Line       :         show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 1029
+Line       :             show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 1051
+Line       :             "<h2>Apollo Tyre Inspection Alarm & Event Report</h2>"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 1062
+Line       :         show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 891
+Line       :                 logo_label.setText("Apollo Streamlit\nAnnotation Tool")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 893
+Line       :             logo_label.setText("Apollo Streamlit\nAnnotation Tool")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\augmentation_wizard.py
+LineNumber : 1193
+Line       :     Open the augmentation tool from the already-running Apollo QApplication.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\augmentation_wizard.py
+LineNumber : 1198
+Line       :     - Does not start a second Qt event loop when Apollo is already running.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 127
+Line       : # APOLLO THEMED MESSAGE BOXES
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 129
+Line       : _APOLLO_MESSAGE_BOX_STYLE = """
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 187
+Line       : def _apply_apollo_message_box_theme(box, minimum_width=470):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 188
+Line       :     """Force message dialogs to use the Apollo light theme.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 208
+Line       :     box.setStyleSheet(_APOLLO_MESSAGE_BOX_STYLE)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 213
+Line       : def _show_apollo_message(parent, title, text, icon):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 220
+Line       :     _apply_apollo_message_box_theme(box)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 224
+Line       : def _apollo_information(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 225
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Information)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 228
+Line       : def _apollo_warning(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 229
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Warning)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 232
+Line       : def _apollo_critical(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 233
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Critical)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 239
+Line       :         _apollo_warning(parent, "Missing Output Folder", "Please enter an output folder path.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 244
+Line       :         _apollo_critical(parent, "Output Folder Error", f"Could not create output folder:\n{folder}\n\n{error}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 248
+Line       :         _apollo_warning(parent, "Open Folder Failed", f"Could not open output folder:\n{folder}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 848
+Line       :             r"C:\Users\PrajwalSridhar\Desktop\Apollo_share"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1148
+Line       :             _apollo_warning(self, "Capture Running", "Capture is already running.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1154
+Line       :             _apollo_warning(self, "Missing Folder", "Please select save folder.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1200
+Line       :         _apollo_information(self, "Capture Finished", msg)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1210
+Line       :         _apollo_critical(self, "Capture Error", err)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2211
+Line       :                 _apollo_warning(self, "Missing SKU", "Select or enter an SKU first.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2218
+Line       :                 _apollo_warning(self, "Camera Profile Missing", f"Camera profile not found:\n{path}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2229
+Line       :                 _apollo_critical(self, "Camera Profile Error", str(error))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2248
+Line       :             _apollo_information(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2350
+Line       :                 _apollo_warning(self, "Calculated line rates exceed camera limits", "\n".join(warnings) +
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2362
+Line       :             _apollo_warning(self, "Line rate calculation failed", str(error))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2646
+Line       :             "APOLLO_SELECTED_SKU": str(runtime_profile.get("sku_name", "CAPTURE_PAGE")),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2647
+Line       :             "APOLLO_CAMERA_PROFILE_PATH": self.loaded_camera_profile_path,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2648
+Line       :             "APOLLO_CAMERA_PROFILE_JSON": json.dumps(runtime_profile),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2649
+Line       :             "APOLLO_FFC_SAVE_DIR": self.save_dir_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2650
+Line       :             "APOLLO_CAPTURE_MODE": self.mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2651
+Line       :             "APOLLO_NUM_FULL_IMAGES": str(self.num_main_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2652
+Line       :             "APOLLO_NUM_BEAD_IMAGES": str(self.num_bead_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2653
+Line       :             "APOLLO_CAMERA_HEIGHT": str(self.camera_height_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2654
+Line       :             "APOLLO_SHARED_CAMERA_SERIAL": self.shared_camera_serial,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2655
+Line       :             "APOLLO_SHARED_CAMERA_HEIGHT": str(self.camera_height_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2656
+Line       :             "APOLLO_SHARED_SINGLE_FRAME_MODE": "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2657
+Line       :             "APOLLO_SHARED_FRAME_START_MODE": "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2658
+Line       :             "APOLLO_FINAL_HEIGHT": str(self.final_height_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2659
+Line       :             "APOLLO_PIXEL_FORMAT": self.pixel_format_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2660
+Line       :             "APOLLO_NUM_STREAM_BUFFERS": str(self.stream_buffers_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2661
+Line       :             "APOLLO_BUFFER_TIMEOUT_MS": str(self.buffer_timeout_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2662
+Line       :             "APOLLO_PACKET_SIZE": str(self.packet_size_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2663
+Line       :             "APOLLO_PACKET_DELAY": str(self.packet_delay_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2664
+Line       :             "APOLLO_PNG_COMPRESSION": str(self.png_compression_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2665
+Line       :             "APOLLO_PRESERVE_SOURCE_BIT_DEPTH": "1" if self.output_bit_depth_combo.currentText().strip().startswith("Source") else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2666
+Line       :             "APOLLO_SAVE_AS_8BIT": "1" if self.output_bit_depth_combo.currentText().strip() == "8-bit" else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2667
+Line       :             "APOLLO_SAVE_IMAGE_FORMAT": normalise_image_format(self.save_format_combo.currentText()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2668
+Line       :             "APOLLO_CAPTURE_BUILD_MODE": self.capture_build_mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2669
+Line       :             "APOLLO_TIME_CAPTURE_SEC": str(self.time_capture_sec_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2671
+Line       :             "APOLLO_PLC_IP": self.plc_ip_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2672
+Line       :             "APOLLO_PLC_RACK": str(self.plc_rack_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2673
+Line       :             "APOLLO_PLC_SLOT": str(self.plc_slot_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2674
+Line       :             "APOLLO_PLC_DB": str(self.plc_db_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2675
+Line       :             "APOLLO_MAIN_PLC_BYTE": str(self.main_byte_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2676
+Line       :             "APOLLO_MAIN_PLC_BIT": str(self.main_bit_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2677
+Line       :             "APOLLO_BEAD_PLC_BYTE": str(self.bead_byte_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2678
+Line       :             "APOLLO_BEAD_PLC_BIT": str(self.bead_bit_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2679
+Line       :             "APOLLO_PLC_POLL_DELAY_SEC": str(self.poll_delay_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2680
+Line       :             "APOLLO_MAIN_TRIGGER_LATCH_ENABLED": "1" if self.main_latch_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2681
+Line       :             "APOLLO_OVERLAP_SHARED_REARM": "1" if self.overlap_rearm_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2682
+Line       :             "APOLLO_AFTER_TRIGGER_DELAY_SEC": str(self.after_trigger_delay_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2684
+Line       :             "APOLLO_ENABLE_SOFTWARE_FFC": "1" if self.enable_ffc_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2685
+Line       :             "APOLLO_SAVE_RAW_IMAGES": "1" if self.save_raw_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2686
+Line       :             "APOLLO_SAVE_CORRECTED_IMAGES": "1" if self.save_corrected_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2687
+Line       :             "APOLLO_SAVE_GAIN_NPY": "1" if self.save_gain_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2688
+Line       :             "APOLLO_GAIN_TARGET_MODE": self.gain_target_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2689
+Line       :             "APOLLO_GAIN_RANGE_MIN": str(self.gain_min_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2690
+Line       :             "APOLLO_GAIN_RANGE_MAX": str(self.gain_max_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2691
+Line       :             "APOLLO_FFC_ROW_BLOCK": str(self.ffc_row_block_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2692
+Line       :             "APOLLO_CAMERA_CONFIGS_JSON": self.build_camera_configs_json(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2825
+Line       :             _apollo_warning(self, "Already Running", "Capture is already running.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2832
+Line       :                 _apollo_warning(self, "Line rates exceed estimated limits",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2844
+Line       :                             _apollo_warning(self, "Line rate changed", "Recalculate line rates before capture.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2852
+Line       :                 _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2860
+Line       :                     _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2875
+Line       :             _apollo_warning(self, "Calculate line rates", "Enter tyre specification and RPM, then click Calculate & Update Table before starting capture.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2878
+Line       :             _apollo_warning(self, "Unsafe calculated line rates", "Resolve camera timing limitations and recalculate before capture.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2898
+Line       :                 _apollo_warning(self, "Recalculate line rates",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2903
+Line       :             _apollo_warning(self, "Missing Script", f"Runner script not found:\n{script_path}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2907
+Line       :             _apollo_warning(self, "Missing Save Folder", "Please select save folder.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2955
+Line       :             _apollo_critical(self, "Start Failed", "Could not start auto capture process.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 122
+Line       : # APOLLO THEMED MESSAGE BOXES
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 124
+Line       : _APOLLO_MESSAGE_BOX_STYLE = """
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 182
+Line       : def _apply_apollo_message_box_theme(box, minimum_width=470):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 183
+Line       :     """Force message dialogs to use the Apollo light theme.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 203
+Line       :     box.setStyleSheet(_APOLLO_MESSAGE_BOX_STYLE)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 208
+Line       : def _show_apollo_message(parent, title, text, icon):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 215
+Line       :     _apply_apollo_message_box_theme(box)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 219
+Line       : def _apollo_information(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 220
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Information)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 223
+Line       : def _apollo_warning(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 224
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Warning)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 227
+Line       : def _apollo_critical(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 228
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Critical)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 234
+Line       :         _apollo_warning(parent, "Missing Output Folder", "Please enter an output folder path.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 239
+Line       :         _apollo_critical(parent, "Output Folder Error", f"Could not create output folder:\n{folder}\n\n{error}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 243
+Line       :         _apollo_warning(parent, "Open Folder Failed", f"Could not open output folder:\n{folder}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 857
+Line       :             r"C:\Users\PrajwalSridhar\Desktop\Apollo_share"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1157
+Line       :             _apollo_warning(self, "Capture Running", "Capture is already running.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1163
+Line       :             _apollo_warning(self, "Missing Folder", "Please select save folder.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1209
+Line       :         _apollo_information(self, "Capture Finished", msg)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1219
+Line       :         _apollo_critical(self, "Capture Error", err)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2136
+Line       :                 _apollo_warning(self, "Missing SKU", "Select or enter an SKU first.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2143
+Line       :                 _apollo_warning(self, "Camera Profile Missing", f"Camera profile not found:\n{path}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2154
+Line       :                 _apollo_critical(self, "Camera Profile Error", str(error))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2172
+Line       :             _apollo_information(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2423
+Line       :             "APOLLO_SELECTED_SKU": str(runtime_profile.get("sku_name", "CAPTURE_PAGE")),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2424
+Line       :             "APOLLO_CAMERA_PROFILE_PATH": self.loaded_camera_profile_path,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2425
+Line       :             "APOLLO_CAMERA_PROFILE_JSON": json.dumps(runtime_profile),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2426
+Line       :             "APOLLO_FFC_SAVE_DIR": self.save_dir_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2427
+Line       :             "APOLLO_CAPTURE_MODE": self.mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2428
+Line       :             "APOLLO_NUM_FULL_IMAGES": str(self.num_main_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2429
+Line       :             "APOLLO_NUM_BEAD_IMAGES": str(self.num_bead_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2430
+Line       :             "APOLLO_CAMERA_HEIGHT": str(self.camera_height_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2431
+Line       :             "APOLLO_SHARED_CAMERA_SERIAL": self.shared_camera_serial,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2432
+Line       :             "APOLLO_SHARED_CAMERA_HEIGHT": str(self.camera_height_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2433
+Line       :             "APOLLO_SHARED_SINGLE_FRAME_MODE": "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2434
+Line       :             "APOLLO_SHARED_FRAME_START_MODE": "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2435
+Line       :             "APOLLO_FINAL_HEIGHT": str(self.final_height_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2436
+Line       :             "APOLLO_PIXEL_FORMAT": self.pixel_format_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2437
+Line       :             "APOLLO_NUM_STREAM_BUFFERS": str(self.stream_buffers_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2438
+Line       :             "APOLLO_BUFFER_TIMEOUT_MS": str(self.buffer_timeout_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2439
+Line       :             "APOLLO_PACKET_SIZE": str(self.packet_size_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2440
+Line       :             "APOLLO_PACKET_DELAY": str(self.packet_delay_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2441
+Line       :             "APOLLO_PNG_COMPRESSION": str(self.png_compression_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2442
+Line       :             "APOLLO_SAVE_AS_8BIT": "1" if self.output_bit_depth_combo.currentText().strip() == "8-bit" else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2443
+Line       :             "APOLLO_SAVE_IMAGE_FORMAT": self.save_format_combo.currentText().strip().lower(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2444
+Line       :             "APOLLO_CAPTURE_BUILD_MODE": self.capture_build_mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2445
+Line       :             "APOLLO_TIME_CAPTURE_SEC": str(self.time_capture_sec_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2447
+Line       :             "APOLLO_PLC_IP": self.plc_ip_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2448
+Line       :             "APOLLO_PLC_RACK": str(self.plc_rack_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2449
+Line       :             "APOLLO_PLC_SLOT": str(self.plc_slot_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2450
+Line       :             "APOLLO_PLC_DB": str(self.plc_db_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2451
+Line       :             "APOLLO_MAIN_PLC_BYTE": str(self.main_byte_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2452
+Line       :             "APOLLO_MAIN_PLC_BIT": str(self.main_bit_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2453
+Line       :             "APOLLO_BEAD_PLC_BYTE": str(self.bead_byte_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2454
+Line       :             "APOLLO_BEAD_PLC_BIT": str(self.bead_bit_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2455
+Line       :             "APOLLO_PLC_POLL_DELAY_SEC": str(self.poll_delay_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2456
+Line       :             "APOLLO_MAIN_TRIGGER_LATCH_ENABLED": "1" if self.main_latch_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2457
+Line       :             "APOLLO_OVERLAP_SHARED_REARM": "1" if self.overlap_rearm_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2458
+Line       :             "APOLLO_AFTER_TRIGGER_DELAY_SEC": str(self.after_trigger_delay_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2460
+Line       :             "APOLLO_ENABLE_SOFTWARE_FFC": "1" if self.enable_ffc_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2461
+Line       :             "APOLLO_SAVE_RAW_IMAGES": "1" if self.save_raw_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2462
+Line       :             "APOLLO_SAVE_CORRECTED_IMAGES": "1" if self.save_corrected_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2463
+Line       :             "APOLLO_SAVE_GAIN_NPY": "1" if self.save_gain_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2464
+Line       :             "APOLLO_GAIN_TARGET_MODE": self.gain_target_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2465
+Line       :             "APOLLO_GAIN_RANGE_MIN": str(self.gain_min_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2466
+Line       :             "APOLLO_GAIN_RANGE_MAX": str(self.gain_max_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2467
+Line       :             "APOLLO_FFC_ROW_BLOCK": str(self.ffc_row_block_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2468
+Line       :             "APOLLO_CAMERA_CONFIGS_JSON": self.build_camera_configs_json(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2601
+Line       :             _apollo_warning(self, "Already Running", "Capture is already running.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2611
+Line       :                 _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2619
+Line       :                     _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2631
+Line       :             _apollo_warning(self, "Missing Script", f"Runner script not found:\n{script_path}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2635
+Line       :             _apollo_warning(self, "Missing Save Folder", "Please select save folder.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2681
+Line       :             _apollo_critical(self, "Start Failed", "Could not start auto capture process.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 647
+Line       :         default_name = f"Apollo_Dashboard_Report_{datetime.now():%Y%m%d_%H%M%S}.pdf"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 664
+Line       :             "Apollo Dashboard Report - DEMO DATA"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 666
+Line       :             else "Apollo Dashboard Report"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 730
+Line       :         self.setWindowTitle("Apollo Tyres - Dashboard")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 746
+Line       :         brand = QtWidgets.QLabel("Apollo Dashboard")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 811
+Line       : class ApolloDashboardCardsWidget(QtWidgets.QWidget):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 140
+Line       :         self.setWindowTitle("Apollo Camera Live Preview")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 1042
+Line       :                 "This camera has no AcquisitionLineRate nodes; Apollo skips them."
+
+Path       : D:\CEAT_v1.0.0\src\Pages\inspection_history_page.py
+LineNumber : 848
+Line       :         <h1>Apollo Tyre Inspection Inspection Report</h1>
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 192
+Line       :         # Separate, named controls keep the Apollo theme from accidentally
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1
+Line       : """Teledyne DALSA multi-laser capture page used inside the Apollo Capture page.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 149
+Line       : # APOLLO THEMED MESSAGE BOXES
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 151
+Line       : _APOLLO_MESSAGE_BOX_STYLE = """
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 209
+Line       : def _apply_apollo_message_box_theme(box, minimum_width=470):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 210
+Line       :     """Force message dialogs to use the Apollo light theme.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 230
+Line       :     box.setStyleSheet(_APOLLO_MESSAGE_BOX_STYLE)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 235
+Line       : def _show_apollo_message(parent, title, text, icon):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 242
+Line       :     _apply_apollo_message_box_theme(box)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 246
+Line       : def _apollo_information(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 247
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Information)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 250
+Line       : def _apollo_warning(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 251
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Warning)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 254
+Line       : def _apollo_critical(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 255
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Critical)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 262
+Line       :         _apollo_warning(parent, "Missing Output Folder", "Select an output folder first.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 268
+Line       :         _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 277
+Line       :         _apollo_warning(parent, "Open Folder Failed", f"Could not open:\n{folder}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1283
+Line       :                 "APOLLO_LASER_RUN_MODE": self.run_mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1284
+Line       :                 "APOLLO_LASER_OUT_ROOT": self.save_dir_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1285
+Line       :                 "APOLLO_LASER_COUNT": str(min(self.laser_count_spin.value(), len(targets))),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1286
+Line       :                 "APOLLO_LASER_CAPTURE_MODE": self.capture_mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1287
+Line       :                 "APOLLO_LASER_TARGET_SERIALS": ",".join(targets),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1288
+Line       :                 "APOLLO_LASER_NUM_BUFFERS": str(self.num_buffers_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1289
+Line       :                 "APOLLO_LASER_WAIT_TIMEOUT_MS": str(self.wait_timeout_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1290
+Line       :                 "APOLLO_LASER_KEEP_RAW": "1" if self.keep_raw_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1291
+Line       :                 "APOLLO_LASER_KEEP_META": "1" if self.keep_meta_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1292
+Line       :                 "APOLLO_LASER_CONFIGS_JSON": json.dumps(configs),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1293
+Line       :                 "APOLLO_LASER_FULL_ASCII_PLY": "1" if self.full_ply_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1294
+Line       :                 "APOLLO_LASER_PLY_FORMAT": str(converter["ply_format"]),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1295
+Line       :                 "APOLLO_LASER_DEBUG_PLY_STEP": str(converter["debug_ply_step"]),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1296
+Line       :                 "APOLLO_LASER_CENTER_Z": "1" if self.center_z_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1297
+Line       :                 "APOLLO_LASER_INVALID_C_VALUE": str(self.invalid_c_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1298
+Line       :                 "APOLLO_LASER_X_SCALER_UM": str(self.x_scaler_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1299
+Line       :                 "APOLLO_LASER_Z_SCALER_UM": str(self.z_scaler_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1300
+Line       :                 "APOLLO_LASER_Y_STEP_MM": str(self.y_step_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1301
+Line       :                 "APOLLO_LASER_PLC_IP": self.plc_ip_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1302
+Line       :                 "APOLLO_LASER_PLC_RACK": str(self.plc_rack_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1303
+Line       :                 "APOLLO_LASER_PLC_SLOT": str(self.plc_slot_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1304
+Line       :                 "APOLLO_LASER_PLC_DB": str(self.plc_db_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1305
+Line       :                 "APOLLO_LASER_PLC_BYTE": str(self.plc_byte_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1306
+Line       :                 "APOLLO_LASER_PLC_BIT": str(self.plc_bit_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1307
+Line       :                 "APOLLO_LASER_PLC_POLL_SEC": str(self.plc_poll_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1308
+Line       :                 "APOLLO_LASER_PLC_RECONNECT_SEC": str(self.plc_reconnect_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1348
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1358
+Line       :             _apollo_information(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1367
+Line       :             _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1408
+Line       :         _apply_apollo_message_box_theme(mode_box, minimum_width=560)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1445
+Line       :             _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1528
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1535
+Line       :             _apollo_warning(self, "Missing Save Folder", "Select a save folder.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1538
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1545
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1553
+Line       :             _apollo_warning(self, "Missing PLC IP", "Enter the PLC IP address.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1605
+Line       :             _apollo_warning(self, "Already Running", "Laser capture is already running.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 1653
+Line       :             _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1
+Line       : """Teledyne DALSA multi-laser capture page used inside the Apollo Capture page.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 139
+Line       : # APOLLO THEMED MESSAGE BOXES
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 141
+Line       : _APOLLO_MESSAGE_BOX_STYLE = """
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 199
+Line       : def _apply_apollo_message_box_theme(box, minimum_width=470):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 200
+Line       :     """Force message dialogs to use the Apollo light theme.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 220
+Line       :     box.setStyleSheet(_APOLLO_MESSAGE_BOX_STYLE)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 225
+Line       : def _show_apollo_message(parent, title, text, icon):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 232
+Line       :     _apply_apollo_message_box_theme(box)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 236
+Line       : def _apollo_information(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 237
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Information)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 240
+Line       : def _apollo_warning(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 241
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Warning)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 244
+Line       : def _apollo_critical(parent, title, text):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 245
+Line       :     return _show_apollo_message(parent, title, text, QMessageBox.Critical)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 252
+Line       :         _apollo_warning(parent, "Missing Output Folder", "Select an output folder first.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 258
+Line       :         _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 267
+Line       :         _apollo_warning(parent, "Open Folder Failed", f"Could not open:\n{folder}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1185
+Line       :                 "APOLLO_LASER_RUN_MODE": self.run_mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1186
+Line       :                 "APOLLO_LASER_OUT_ROOT": self.save_dir_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1187
+Line       :                 "APOLLO_LASER_COUNT": str(min(self.laser_count_spin.value(), len(targets))),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1188
+Line       :                 "APOLLO_LASER_CAPTURE_MODE": self.capture_mode_combo.currentText(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1189
+Line       :                 "APOLLO_LASER_TARGET_SERIALS": ",".join(targets),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1190
+Line       :                 "APOLLO_LASER_NUM_BUFFERS": str(self.num_buffers_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1191
+Line       :                 "APOLLO_LASER_WAIT_TIMEOUT_MS": str(self.wait_timeout_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1192
+Line       :                 "APOLLO_LASER_KEEP_RAW": "1" if self.keep_raw_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1193
+Line       :                 "APOLLO_LASER_KEEP_META": "1" if self.keep_meta_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1194
+Line       :                 "APOLLO_LASER_CONFIGS_JSON": json.dumps(configs),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1195
+Line       :                 "APOLLO_LASER_FULL_ASCII_PLY": "1" if self.full_ply_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1196
+Line       :                 "APOLLO_LASER_PLY_FORMAT": str(converter["ply_format"]),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1197
+Line       :                 "APOLLO_LASER_DEBUG_PLY_STEP": str(converter["debug_ply_step"]),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1198
+Line       :                 "APOLLO_LASER_CENTER_Z": "1" if self.center_z_chk.isChecked() else "0",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1199
+Line       :                 "APOLLO_LASER_INVALID_C_VALUE": str(self.invalid_c_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1200
+Line       :                 "APOLLO_LASER_X_SCALER_UM": str(self.x_scaler_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1201
+Line       :                 "APOLLO_LASER_Z_SCALER_UM": str(self.z_scaler_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1202
+Line       :                 "APOLLO_LASER_Y_STEP_MM": str(self.y_step_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1203
+Line       :                 "APOLLO_LASER_PLC_IP": self.plc_ip_edit.text().strip(),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1204
+Line       :                 "APOLLO_LASER_PLC_RACK": str(self.plc_rack_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1205
+Line       :                 "APOLLO_LASER_PLC_SLOT": str(self.plc_slot_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1206
+Line       :                 "APOLLO_LASER_PLC_DB": str(self.plc_db_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1207
+Line       :                 "APOLLO_LASER_PLC_BYTE": str(self.plc_byte_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1208
+Line       :                 "APOLLO_LASER_PLC_BIT": str(self.plc_bit_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1209
+Line       :                 "APOLLO_LASER_PLC_POLL_SEC": str(self.plc_poll_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1210
+Line       :                 "APOLLO_LASER_PLC_RECONNECT_SEC": str(self.plc_reconnect_spin.value()),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1250
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1260
+Line       :             _apollo_information(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1269
+Line       :             _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1310
+Line       :         _apply_apollo_message_box_theme(mode_box, minimum_width=560)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1347
+Line       :             _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1430
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1437
+Line       :             _apollo_warning(self, "Missing Save Folder", "Select a save folder.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1440
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1447
+Line       :             _apollo_warning(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1455
+Line       :             _apollo_warning(self, "Missing PLC IP", "Enter the PLC IP address.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1507
+Line       :             _apollo_warning(self, "Already Running", "Laser capture is already running.")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 1555
+Line       :             _apollo_critical(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 573
+Line       :         self.setObjectName("ApolloFinalLogin")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 580
+Line       :             QDialog#ApolloFinalLogin {
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 748
+Line       :         apollo_logo = QLabel()
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 751
+Line       :         for label in (apollo_logo, eyres_logo):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 763
+Line       :         apollo_pixmap = QPixmap(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 771
+Line       :         logo_row.addWidget(apollo_logo, 1)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 1176
+Line       :                         apollo_logo,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window.py
+LineNumber : 1177
+Line       :                         apollo_pixmap,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 1
+Line       : """Apollo PyQt6 login page - migration step 1.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 23
+Line       : from src.COMMON.ui6.theme import ApolloTheme
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 26
+Line       : T = ApolloTheme
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 83
+Line       :     """Small Apollo-styled replacement for native QMessageBox popups."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 222
+Line       :     """Simple responsive Apollo login backed by the existing RBAC service."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 229
+Line       :         self.settings = QSettings("EyResAI", "ApolloSmartQC")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 237
+Line       :         self.setWindowTitle("Apollo Tyres ú Login")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 238
+Line       :         icon = self.img_dir / "Apollo.ico"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 295
+Line       :         self.footer = QLabel("c EyRes.AI Solutions Pvt Ltd ú Apollo Smart Tyre Inspection")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 317
+Line       :         self.apollo_logo = QLabel()
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 320
+Line       :         top.addWidget(self.apollo_logo, 0, Qt.AlignmentFlag.AlignVCenter)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 350
+Line       :         self.login_title = QLabel("Sign in to Apollo")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 452
+Line       :         line_edit._apollo_field_frame = frame
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 483
+Line       :         self._set_scaled_logo(self.apollo_logo,
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 484
+Line       :                               self.img_dir / "Apollo_white-removebg-preview.png",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\login_window_pyqt6.py
+LineNumber : 537
+Line       :             frame = getattr(obj, "_apollo_field_frame", None)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 676
+Line       :     """Apollo-styled workflow readiness report."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 3235
+Line       :         tyre_name_edit.setPlaceholderText("Example: Apollo Amazer 4G")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 3250
+Line       :         barcode_pattern_edit.setPlaceholderText("Example: APOLLO-* or regex pattern")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 640
+Line       :     """Apollo-styled workflow readiness report."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2965
+Line       :         tyre_name_edit.setPlaceholderText("Example: Apollo Amazer 4G")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2980
+Line       :         barcode_pattern_edit.setPlaceholderText("Example: APOLLO-* or regex pattern")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 969
+Line       :                 "PLC Recipe Name uses Tyre Name; SKU_### remains Apollo internal identity.\n\n"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\repeatability_page.py
+LineNumber : 1
+Line       : """Responsive Apollo offline Sidewall 1 laser measurement workspace (PyQt5)."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\repeatability_page.py
+LineNumber : 471
+Line       :         # Page width is the available content width after Apollo's sidebar.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\repeatability_page.py
+LineNumber : 522
+Line       :             cfg=self._config(); self.config_snapshot=json.dumps(cfg,sort_keys=True); run=Path(cfg['output_dir'])/('laser_'+datetime.now().strftime('%Y%m%d_%H%M%S')+'_'+uuid.uuid4().hex[:8]); 
+             run.mkdir(parents=True,exist_ok=False); cfg['output_dir']=str(run); path=run/'apollo_config.json'; path.write_text(json.dumps(cfg,indent=2),encoding='utf-8')
+
+Path       : D:\CEAT_v1.0.0\src\Pages\repeatability_page.py
+LineNumber : 530
+Line       :             QMessageBox.warning(self,'Python worker','Run Apollo from its Python environment. A frozen EXE needs a separately packaged laser worker.'); return
+
+Path       : D:\CEAT_v1.0.0\src\Pages\repeatability_page.py
+LineNumber : 546
+Line       :                 with (self.run_dir/'apollo_console.log').open('a',encoding='utf-8') as f:f.write(s)
+
+Path       : D:\CEAT_v1.0.0\src\Pages\repeatability_page.py
+LineNumber : 657
+Line       :         # Avoid orphaned compute workers on logout or switching Apollo pages.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 38
+Line       : from src.UI.apollo_ui_feedback import show_apollo_message as show_apollo_standard_message
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 51
+Line       :     """Show a compact, readable Apollo-themed message box."""
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 52
+Line       :     return show_apollo_standard_message(
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 1167
+Line       :                 "Review, acknowledge, clear and export Apollo alarm/event records.",
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 1
+Line       : """Production User & Role Management page for Apollo Tyre Inspection RBAC.
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 224
+Line       :         self.setWindowTitle("Create Apollo User")
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 46
+Line       : APOLLO_STANDARD_DIALOG_STYLE = f"""
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 179
+Line       : class CompactApolloTooltip(QFrame):
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 188
+Line       :         self.setObjectName("ApolloCompactTooltip")
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 198
+Line       :         self.label.setObjectName("ApolloCompactTooltipText")
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 205
+Line       :             QFrame#ApolloCompactTooltip {{
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 211
+Line       :             QLabel#ApolloCompactTooltipText {{
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 285
+Line       :     dialog.setStyleSheet(APOLLO_STANDARD_DIALOG_STYLE)
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 356
+Line       : def show_apollo_message(
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 385
+Line       : class ApolloUiFeedbackManager(QObject):
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 391
+Line       :         self.tooltip = CompactApolloTooltip()
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 446
+Line       : def install_apollo_ui_feedback(app: QApplication) -> ApolloUiFeedbackManager:
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 448
+Line       :     existing = getattr(app, "_apollo_ui_feedback_manager", None)
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 449
+Line       :     if isinstance(existing, ApolloUiFeedbackManager):
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 458
+Line       :     manager = ApolloUiFeedbackManager(app)
+
+Path       : D:\CEAT_v1.0.0\src\UI\apollo_ui_feedback.py
+LineNumber : 460
+Line       :     app._apollo_ui_feedback_manager = manager
+
+Path       : D:\CEAT_v1.0.0\src\UI\live_progress_ui.py
+LineNumber : 295
+Line       :     outer._apollo_progress_row = row
+
+Path       : D:\CEAT_v1.0.0\src\UI\phase2g_ui.py
+LineNumber : 38
+Line       :         "ApolloFormDialogScroll"
+
+Path       : D:\CEAT_v1.0.0\src\UI\responsive_ui.py
+LineNumber : 221
+Line       :     area = scroll_container(stack, 'ApolloPageScroll')
+
+Path       : D:\CEAT_v1.0.0\src\UI\responsive_ui.py
+LineNumber : 222
+Line       :     area.setStyleSheet('QScrollArea#ApolloPageScroll { background: #F3F5F9; border: none; }')
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ai_bundle_preflight.py
+LineNumber : 3
+Line       : """Fail-closed validation of a loaded Apollo PatchCore SKU bundle.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\alarm_codes.py
+LineNumber : 3
+Line       : """Central alarm definitions for Apollo Tyre Inspection V5.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\alarm_codes.py
+LineNumber : 101
+Line       :             "Check MongoDB/network availability. Keep Apollo running so the background recovery "
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\alarm_repository.py
+LineNumber : 3
+Line       : """PostgreSQL persistence for Apollo Tyre Inspection alarms and events."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\alarm_repository.py
+LineNumber : 88
+Line       :             "title": _safe_text(alarm.get("title"), "Apollo alarm"),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\alarm_service.py
+LineNumber : 3
+Line       : """Alarm lifecycle service for Apollo Tyre Inspection V5.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\camera_geometry_contract.py
+LineNumber : 6
+Line       : Apollo production contract for this deployment:
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\camera_role_mapping.py
+LineNumber : 1
+Line       : """Authoritative Apollo camera role-to-serial mapping utilities.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\camera_role_mapping.py
+LineNumber : 68
+Line       :     Precedence matches the rest of Apollo configuration: process environment first,
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\capture_image_io.py
+LineNumber : 1
+Line       : """Lossless camera-image persistence for Apollo capture and Live inspection.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\capture_image_io.py
+LineNumber : 91
+Line       :             "Lossless Apollo capture supports uint8/uint16 camera data only; "
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 1
+Line       : """Central configuration service for the Apollo Tyre Inspection application.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 239
+Line       :       1. APOLLO_SECRETS_FILE operating-system environment variable
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 240
+Line       :       2. %PROGRAMDATA%\\Apollo\\config\\secrets.env on Windows
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 241
+Line       :       3. ~/.config/apollo/secrets.env on non-Windows systems
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 243
+Line       :     explicit = str(os.environ.get("APOLLO_SECRETS_FILE", "")).strip()
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 250
+Line       :         return program_data / "Apollo" / "config" / "secrets.env"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 252
+Line       :     return Path.home() / ".config" / "apollo" / "secrets.env"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 346
+Line       :     name: str = "Apollo Tyre Inspection"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 356
+Line       :     name: str = "EyresQC_Apollo"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 399
+Line       :     database_path: Path = Path("data/security/apollo_security.db")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 418
+Line       :     # Existing Apollo inspection-image collections and GridFS buckets.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 691
+Line       :             if key in combined or key.startswith("APOLLO_"):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 777
+Line       :         Relative runtime paths follow ``APOLLO_RUNTIME_ROOT`` instead of the
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 796
+Line       :             or key.startswith("APOLLO_")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 850
+Line       :         # APOLLO_RUNTIME_ROOT is configured. The project root remains the
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 852
+Line       :         runtime_root = self.get_path("APOLLO_RUNTIME_ROOT", self.project_root) or self.project_root
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 933
+Line       :             name=self.get_str("DATABASE_NAME", "EyresQC_Apollo", required=True),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 972
+Line       :                 "data/security/apollo_security.db",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 974
+Line       :             ) or (runtime_root / "data" / "security" / "apollo_security.db"),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 1012
+Line       :             segmentation_weight=self._model_path("WEIGHT_FILE_Apollo"),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 1201
+Line       :                     "DEPLOYMENT=True but APOLLO_RUNTIME_ROOT still uses the application source tree",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 1202
+Line       :                     key="APOLLO_RUNTIME_ROOT",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config.py
+LineNumber : 1467
+Line       :             "WEIGHT_FILE_Apollo": cfg.models.segmentation_weight,
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config_contract.py
+LineNumber : 1
+Line       : """Versioned configuration-contract validation for Apollo.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config_contract.py
+LineNumber : 34
+Line       :         raise FileNotFoundError(f"Apollo configuration contract not found: {path}")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\config_contract.py
+LineNumber : 116
+Line       :     # Unknown/typo keys in Apollo-owned config files are dangerous because the
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_journal.py
+LineNumber : 5
+Line       : process/Windows stop leaves enough evidence for Apollo to put the tyre on HOLD
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_journal.py
+LineNumber : 128
+Line       :         # recoverable from backups/logs rather than crashing Apollo startup.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_journal.py
+LineNumber : 528
+Line       :         "Apollo will not automatically resume, re-send a PLC result, or finalize "
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 15
+Line       :         "warn_env": "APOLLO_TIMING_SLA_CAPTURE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 16
+Line       :         "breach_env": "APOLLO_TIMING_SLA_CAPTURE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 21
+Line       :         "warn_env": "APOLLO_TIMING_SLA_CAMERA_SIDE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 22
+Line       :         "breach_env": "APOLLO_TIMING_SLA_CAMERA_SIDE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 27
+Line       :         "warn_env": "APOLLO_TIMING_SLA_FFC_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 28
+Line       :         "breach_env": "APOLLO_TIMING_SLA_FFC_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 33
+Line       :         "warn_env": "APOLLO_TIMING_SLA_FFC_SIDE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 34
+Line       :         "breach_env": "APOLLO_TIMING_SLA_FFC_SIDE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 39
+Line       :         "warn_env": "APOLLO_TIMING_SLA_IMAGE_SAVE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 40
+Line       :         "breach_env": "APOLLO_TIMING_SLA_IMAGE_SAVE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 45
+Line       :         "warn_env": "APOLLO_TIMING_SLA_IMAGE_SAVE_SIDE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 46
+Line       :         "breach_env": "APOLLO_TIMING_SLA_IMAGE_SAVE_SIDE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 51
+Line       :         "warn_env": "APOLLO_TIMING_SLA_PIPELINE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 52
+Line       :         "breach_env": "APOLLO_TIMING_SLA_PIPELINE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 57
+Line       :         "warn_env": "APOLLO_TIMING_SLA_AI_SIDE_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 58
+Line       :         "breach_env": "APOLLO_TIMING_SLA_AI_SIDE_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 63
+Line       :         "warn_env": "APOLLO_TIMING_SLA_CAMERA_READY_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 64
+Line       :         "breach_env": "APOLLO_TIMING_SLA_CAMERA_READY_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 69
+Line       :         "warn_env": "APOLLO_TIMING_SLA_LASER_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 70
+Line       :         "breach_env": "APOLLO_TIMING_SLA_LASER_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 75
+Line       :         "warn_env": "APOLLO_TIMING_SLA_TOTAL_WARN_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 76
+Line       :         "breach_env": "APOLLO_TIMING_SLA_TOTAL_BREACH_SEC",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 103
+Line       :     Numeric limits are intentionally absent by default. This prevents Apollo
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 108
+Line       :     enabled = _bool(source.get("APOLLO_TIMING_SLA_ENABLED"), False)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\cycle_timing_sla.py
+LineNumber : 182
+Line       :     """Flatten the existing Apollo timing structures into SLA-ready metrics."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\db.py
+LineNumber : 506
+Line       :         source_backend="APOLLO_NEW_SKU_LOCAL",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\db.py
+LineNumber : 607
+Line       :         apollo.test_mode_results
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 2
+Line       : Production-grade custom exceptions for Apollo Tyre Inspection application.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 9
+Line       : class ApolloException(Exception):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 10
+Line       :     """Base exception for Apollo application."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 19
+Line       :         Initialize Apollo exception.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 39
+Line       : class ConfigError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 44
+Line       : class ModelLoadError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 49
+Line       : class InferenceError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 54
+Line       : class DatabaseError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 59
+Line       : class ValidationError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 64
+Line       : class DeviceError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 69
+Line       : class CycleExecutionError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\exceptions.py
+LineNumber : 74
+Line       : class CaptureError(ApolloException):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ffc_provenance.py
+LineNumber : 1
+Line       : """Apollo software-FFC provenance helpers (AP-022).
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ffc_provenance.py
+LineNumber : 21
+Line       : FFC_ALGORITHM_ID = "apollo-software-ffc-column-mean-v1"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\full_hardware_check.py
+LineNumber : 369
+Line       :                 self.env.get("APOLLO_LASER_TARGET_SERIALS", ""),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\full_hardware_check.py
+LineNumber : 1132
+Line       :             "Full Hardware Check cannot start while another Apollo feature owns hardware.",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 1
+Line       : """Apollo hardware ownership and single-instance protection.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 65
+Line       :     """Thread-safe in-process ownership registry for Apollo hardware resources."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 166
+Line       :         """Atomically hand requested resources from one Apollo owner to another."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 238
+Line       :     """Keep only one Apollo GUI process active in the current Windows session."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 245
+Line       :         name: str = "Local\\EyresAI_Apollo_QC_SingleInstance",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 282
+Line       :             raise OSError("Unable to create Apollo single-instance mutex")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\hardware_resource_manager.py
+LineNumber : 339
+Line       :             raise RuntimeError("Another Apollo application instance is already running")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\inspection_image_store.py
+LineNumber : 3
+Line       : """PostgreSQL chunked persistence for Apollo inspection-cycle images.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\inspection_image_store.py
+LineNumber : 228
+Line       :             source_backend="APOLLO_INSPECTION_LOCAL",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\inspection_repository.py
+LineNumber : 3
+Line       : """PostgreSQL-backed Apollo inspection repository.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\inspection_schema.py
+LineNumber : 3
+Line       : """Standard PostgreSQL JSONB document builder for Apollo inspection cycles.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\inspection_sync_service.py
+LineNumber : 3
+Line       : """Background recovery service for Apollo's local inspection outbox."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_camera_cycle.py
+LineNumber : 1
+Line       : """Lab camera software-trigger cycle for Apollo PatchCore.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_camera_cycle.py
+LineNumber : 113
+Line       :     runtime = _env_str(env, "APOLLO_RUNTIME_ROOT", "")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_camera_cycle.py
+LineNumber : 163
+Line       :     never <project>/media/LabCapture when APOLLO_RUNTIME_ROOT is configured.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_camera_cycle.py
+LineNumber : 317
+Line       :     # APOLLO_RUNTIME_ROOT is authoritative for LabCapture, LabOutput, and SKU
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_camera_cycle.py
+LineNumber : 319
+Line       :     runtime_root = _env_str(env, "APOLLO_RUNTIME_ROOT", "")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_camera_cycle.py
+LineNumber : 431
+Line       :     """Load an Apollo cycle or accept a manually assembled image-only folder.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 1
+Line       : """Configure and run AI-team DINOv2 V10 against a saved Apollo Lab capture.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 118
+Line       :     path = output_dir / 'apollo_v10_runtime_config.json'
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 130
+Line       :         candidates.append(drive / 'ApolloDinoTemp')
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 167
+Line       :     """Adapt one Apollo capture cycle to V10's filename-stem pairing contract.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 170
+Line       :     with identical stems. Apollo instead names its files sidewall2.png and
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 216
+Line       :     (the log is also published under the normal Apollo LabOutput directory).
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 274
+Line       :             (output_dir / 'apollo_dinov2_error.log').write_text('\n'.join(tail), encoding='utf-8')
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 284
+Line       :             if child.name == 'apollo_v10_runtime_config.json':
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_adapter.py
+LineNumber : 301
+Line       :         (output_dir / 'apollo_dinov2_run.json').write_text(json.dumps(payload, indent=2), encoding='utf-8')
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 1
+Line       : """Apollo Lab ResNet34 V4 bridge. Runs AI-team scripts in a separate process."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 118
+Line       :             'APOLLO_RESNET34_MEDIA': str(media),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 119
+Line       :             'APOLLO_RESNET34_SKU': sku,
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 120
+Line       :             'APOLLO_RESNET34_CAPTURE': str(staging),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 121
+Line       :             'APOLLO_RESNET34_OUTPUT': str(run_root),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 122
+Line       :             'APOLLO_RESNET34_SW1_TEMPLATE': str(assets['sw1_template'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 123
+Line       :             'APOLLO_RESNET34_SW1_RECIPE': str(assets['sw1_recipe'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 124
+Line       :             'APOLLO_RESNET34_SW2_TEMPLATE': str(assets['sw2_template'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 125
+Line       :             'APOLLO_RESNET34_SW2_RECIPE': str(assets['sw2_recipe'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 128
+Line       :             env['APOLLO_RESNET34_CAL_' + side.upper()] = str(p)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 137
+Line       :         env['APOLLO_RESNET34_MEDIA'] = str(overlay)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 160
+Line       :             log_path = out / 'apollo_resnet34_stdout.log'
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 197
+Line       :                          'apollo_resnet34_command.json', 'apollo_resnet34_run.json',
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_adapter.py
+LineNumber : 198
+Line       :                          'apollo_resnet34_stdout.log'):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 1
+Line       : """Apollo Lab SubPatch V3 bridge. Runs AI-team scripts in a separate process."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 116
+Line       :             'APOLLO_SUBPATCH_R_SOURCE_SIDE': 'sidewall1' if 'sidewall1' in assets['sides'] else 'sidewall2',
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 117
+Line       :             'APOLLO_SUBPATCH_MEDIA': str(media),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 118
+Line       :             'APOLLO_SUBPATCH_SKU': sku,
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 119
+Line       :             'APOLLO_SUBPATCH_CAPTURE': str(staging),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 120
+Line       :             'APOLLO_SUBPATCH_OUTPUT': str(run_root),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 121
+Line       :             'APOLLO_SUBPATCH_SW1_TEMPLATE': str(assets['sw1_template'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 122
+Line       :             'APOLLO_SUBPATCH_SW1_RECIPE': str(assets['sw1_recipe'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 123
+Line       :             'APOLLO_SUBPATCH_SW2_TEMPLATE': str(assets['sw2_template'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 124
+Line       :             'APOLLO_SUBPATCH_SW2_RECIPE': str(assets['sw2_recipe'] or ''),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 127
+Line       :             env['APOLLO_SUBPATCH_CAL_' + side.upper()] = str(p)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 144
+Line       :             env['APOLLO_SUBPATCH_MEDIA'] = str(overlay)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 167
+Line       :             log_path = out / 'apollo_subpatch_stdout.log'
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 204
+Line       :                          'apollo_subpatch_command.json', 'apollo_subpatch_run.json',
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_adapter.py
+LineNumber : 205
+Line       :                          'apollo_subpatch_stdout.log'):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\new_sku_capture_paths.py
+LineNumber : 1
+Line       : """Cycle-aware path helpers for the Apollo New SKU workflow.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\plc_result_sender.py
+LineNumber : 95
+Line       :     """Send and verify one ACCEPT or REJECT pulse using Apollo's PLC settings."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\plc_result_sender.py
+LineNumber : 239
+Line       :     This uses the same Apollo PLC result implementation and .env configuration
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\recipe_service.py
+LineNumber : 325
+Line       :             # Reuse Apollo's process-wide PLC I/O guard when available. This is
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\recipe_service.py
+LineNumber : 1342
+Line       :             DB75.DBX546.0 = Recipe LOAD/ACTIVATE from Apollo.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\runtime_backend.py
+LineNumber : 1
+Line       : """Runtime storage-backend selection for the Apollo Tyre Inspection edge application.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\security.py
+LineNumber : 1
+Line       : """Local role-based access control for Apollo Tyre Inspection.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\sku_resize_config.py
+LineNumber : 106
+Line       :     In Apollo deployment we keep that file SKU-wise under media/R_Recipe/<SKU>/.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\sku_resize_config.py
+LineNumber : 220
+Line       :     Supports both Apollo's generated JSON:
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\sku_resize_config.py
+LineNumber : 244
+Line       :     # First apply Apollo's old/current per-SKU resize config if it exists.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\sku_resize_config.py
+LineNumber : 314
+Line       :     # Persist only the Apollo role format to keep New SKU pages stable.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\storage_safety.py
+LineNumber : 73
+Line       :         fd, probe_path = tempfile.mkstemp(prefix=".apollo_storage_probe_", dir=str(directory))
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\storage_safety.py
+LineNumber : 76
+Line       :                 handle.write(b"APOLLO_STORAGE_PROBE")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\storage_safety.py
+LineNumber : 95
+Line       :     """Check whether Apollo may safely start another production tyre cycle.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\storage_safety.py
+LineNumber : 103
+Line       :     same Apollo media root, so checking that filesystem protects the large
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 1
+Line       : """Thread-safe structured logging for the Apollo Tyre Inspection application.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 48
+Line       :     "apollo_log_context", default={}
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 68
+Line       : class ApolloLoggerAdapter(logging.LoggerAdapter):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 81
+Line       :     """Inject Apollo context fields into every standard logging record."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 307
+Line       :         setattr(queue_handler, "_apollo_structured_handler", True)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 361
+Line       : def get_logger(name: str, *, component: Optional[str] = None, **fields: Any) -> ApolloLoggerAdapter:
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\structured_logging.py
+LineNumber : 365
+Line       :     return ApolloLoggerAdapter(logging.getLogger(name), extra)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\dinov2_inference_utils.py
+LineNumber : 28
+Line       : # sequentially in the same Python worker in the current Apollo orchestrator.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\maincycle_dinov2.py
+LineNumber : 2
+Line       : Apollo five-side DINOv2 anomaly-detection main cycle.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\maincycle_dinov2.py
+LineNumber : 1928
+Line       :                     "apollo_maincycle_"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\maincycle_dinov2.py
+LineNumber : 2136
+Line       :             '  "output_root": "C:/ApolloCycles"'
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\maincycle_dinov2.py
+LineNumber : 2496
+Line       :             "cycle_name", "apollo_five_side_cycle"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\maincycle_dinov2.py
+LineNumber : 2729
+Line       :     print("APOLLO FIVE-SIDE DINOV2 MAIN CYCLE")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_dinov2_v10\__init__.py
+LineNumber : 1
+Line       : """Apollo lab-only DINOv2 V10 engine."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\apollo_crop_module.py
+LineNumber : 2
+Line       : apollo_crop_module.py
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\apollo_crop_module.py
+LineNumber : 4
+Line       : Standalone crop + resize module for Apollo five-side tyre inspection.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\apollo_crop_module.py
+LineNumber : 1518
+Line       :     parser = argparse.ArgumentParser(description="Apollo standalone crop + resize module runner")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\apollo_crop_module.py
+LineNumber : 1530
+Line       :     print("APOLLO STANDALONE CROP + RESIZE MODULE COMPLETE")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 35
+Line       : # Apollo runtime overrides are injected by the Lab adapter process.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 156
+Line       : # Apollo Lab override layer: only active for Lab subprocesses.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 157
+Line       : if os.environ.get('APOLLO_RESNET34_MEDIA'):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 158
+Line       :     _media = Path(os.environ['APOLLO_RESNET34_MEDIA'])
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 159
+Line       :     SKU = os.environ.get('APOLLO_RESNET34_SKU', SKU)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 161
+Line       :     RUNS_ROOT = Path(os.environ['APOLLO_RESNET34_OUTPUT'])
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 162
+Line       :     TYRE_FOLDER = Path(os.environ['APOLLO_RESNET34_CAPTURE'])
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 163
+Line       :     SW1_TEMPLATE = os.environ.get('APOLLO_RESNET34_SW1_TEMPLATE', SW1_TEMPLATE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 164
+Line       :     SW1_RECIPE = os.environ.get('APOLLO_RESNET34_SW1_RECIPE', SW1_RECIPE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 165
+Line       :     SW2_TEMPLATE = os.environ.get('APOLLO_RESNET34_SW2_TEMPLATE', SW2_TEMPLATE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 166
+Line       :     SW2_RECIPE = os.environ.get('APOLLO_RESNET34_SW2_RECIPE', SW2_RECIPE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\config.py
+LineNumber : 168
+Line       :         _key = 'APOLLO_RESNET34_CAL_' + _side.upper()
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\main.py
+LineNumber : 6
+Line       : Put this file next to config.py, apollo_crop_module.py and the core/ package
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_resnet34_team\main.py
+LineNumber : 115
+Line       :     import apollo_crop_module as acm
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\01_crop_and_patch.py
+LineNumber : 112
+Line       :     import apollo_crop_module as acm
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\apollo_crop_module.py
+LineNumber : 2
+Line       : apollo_crop_module.py
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\apollo_crop_module.py
+LineNumber : 4
+Line       : Standalone crop + resize module for Apollo five-side tyre inspection.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\apollo_crop_module.py
+LineNumber : 1518
+Line       :     parser = argparse.ArgumentParser(description="Apollo standalone crop + resize module runner")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\apollo_crop_module.py
+LineNumber : 1530
+Line       :     print("APOLLO STANDALONE CROP + RESIZE MODULE COMPLETE")
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 151
+Line       : # Apollo Lab V3 overrides: only filesystem paths, not AI-team feature logic.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 152
+Line       : import os as _apollo_os
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 153
+Line       : _APOLLO_MEDIA = Path(_apollo_os.environ.get("APOLLO_SUBPATCH_MEDIA", str(DATA_ROOT)))
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 154
+Line       : _APOLLO_RUN_OUTPUT = Path(_apollo_os.environ.get("APOLLO_SUBPATCH_OUTPUT", str(RUNS_ROOT)))
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 155
+Line       : _APOLLO_INPUT = Path(_apollo_os.environ.get("APOLLO_SUBPATCH_CAPTURE", str(TYRE_FOLDER)))
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 156
+Line       : _APOLLO_SKU = _apollo_os.environ.get("APOLLO_SUBPATCH_SKU", SKU)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 157
+Line       : if _apollo_os.environ.get("APOLLO_SUBPATCH_MEDIA"):
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 158
+Line       :     SKU = _APOLLO_SKU
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 159
+Line       :     TYRE_FOLDER = _APOLLO_INPUT
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 160
+Line       :     RUNS_ROOT = _APOLLO_RUN_OUTPUT
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 161
+Line       :     SW1_TEMPLATE = _apollo_os.environ.get("APOLLO_SUBPATCH_SW1_TEMPLATE", SW1_TEMPLATE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 162
+Line       :     SW1_RECIPE = _apollo_os.environ.get("APOLLO_SUBPATCH_SW1_RECIPE", SW1_RECIPE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 163
+Line       :     SW2_TEMPLATE = _apollo_os.environ.get("APOLLO_SUBPATCH_SW2_TEMPLATE", SW2_TEMPLATE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 164
+Line       :     SW2_RECIPE = _apollo_os.environ.get("APOLLO_SUBPATCH_SW2_RECIPE", SW2_RECIPE)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 165
+Line       :     CALIBRATION = {side: _apollo_os.environ.get("APOLLO_SUBPATCH_CAL_" + side.upper(), path)
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 168
+Line       :         return _APOLLO_MEDIA / "training" / sku / side / "version_3" / "model_finegrained.pth"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\config.py
+LineNumber : 170
+Line       :         return _APOLLO_MEDIA / "feature_threshold" / sku / side / "version_3" / "thresholds.json"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\lab_subpatch_team\main.py
+LineNumber : 111
+Line       :     import apollo_crop_module as acm
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\asset_store.py
+LineNumber : 1
+Line       : """Chunked PostgreSQL binary-asset storage for Apollo Tyre Inspection."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\connection.py
+LineNumber : 1
+Line       : """Thread-safe PostgreSQL connection-pool manager for Apollo Tyre Inspection."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\connection.py
+LineNumber : 77
+Line       :                 name="apollo-postgres-pool",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\settings.py
+LineNumber : 1
+Line       : """Typed PostgreSQL settings used during the Apollo migration.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\settings.py
+LineNumber : 68
+Line       :                 "postgresql://apollo_user:CHANGE_ME@127.0.0.1:5432/eyresqc_apollo",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\settings.py
+LineNumber : 70
+Line       :             schema=_value(raw, "POSTGRES_SCHEMA", "apollo"),
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\settings.py
+LineNumber : 83
+Line       :                 raw, "POSTGRES_APPLICATION_NAME", "Apollo_Tyre_Inspection_Edge"
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\postgres\__init__.py
+LineNumber : 1
+Line       : """PostgreSQL services used by the Apollo Tyre Inspection application."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\action_catalog_repository.py
+LineNumber : 1
+Line       : """PostgreSQL repository for Apollo OSC/action-catalog data.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\action_catalog_repository.py
+LineNumber : 461
+Line       :             source_backend="APOLLO_ACTION_CATALOG_LOCAL",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\ai_model_repository.py
+LineNumber : 128
+Line       :         source_backend: str = "APOLLO_MODEL_LOCAL",
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\inspection_cycle_repository.py
+LineNumber : 1
+Line       : """PostgreSQL repository for Apollo inspection-cycle metadata."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\recipe_repository.py
+LineNumber : 1
+Line       : """PostgreSQL repository for Apollo SKU recipes and active-recipe state."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\sku_repository.py
+LineNumber : 1
+Line       : """PostgreSQL repository for Apollo SKU master/setup data."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\repositories\__init__.py
+LineNumber : 1
+Line       : """PostgreSQL business repositories used by Apollo Tyre Inspection."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ui6\responsive.py
+LineNumber : 1
+Line       : """Responsive sizing helpers for Apollo PyQt6 pages.
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ui6\theme.py
+LineNumber : 5
+Line       : class ApolloTheme:
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ui6\__init__.py
+LineNumber : 1
+Line       : """Reusable PyQt6 UI helpers for the Apollo desktop migration."""
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ui6\__init__.py
+LineNumber : 3
+Line       : from .theme import ApolloTheme
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\ui6\__init__.py
+LineNumber : 4
+Line       : __all__ = ["ResponsiveMetrics", "current_metrics", "ApolloTheme"]
+
+
+

@@ -1,0 +1,933 @@
+
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 60
+Line       : PURPLE = "#571c86"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 129
+Line       :             QLineEdit:focus { border: 1px solid #571c86; background: white; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 158
+Line       :                     stop:0 #571c86, stop:1 #3a2fa3);
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 191
+Line       :                     background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #571c86, stop:1 #764ba2);
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 221
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 654
+Line       :             color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 718
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 792
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\action_code_plan_page.py
+LineNumber : 802
+Line       :                 background: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 86
+Line       : QLabel#alarmCardValue { font: 800 20px 'Segoe UI'; color: #5B168B; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 94
+Line       :     selection-background-color: #6D2FA0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 97
+Line       : QLineEdit:focus, QComboBox:focus { border: 1px solid #7C3AED; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 104
+Line       :     selection-color: #5B168B;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 114
+Line       : QPushButton#alarmPrimary { background: #6D2FA0; color: #FFFFFF; border: 1px solid #6D2FA0; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 115
+Line       : QPushButton#alarmPrimary:hover { background: #5B168B; border-color: #5B168B; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 118
+Line       : QPushButton#alarmSecondary { background: #FFFFFF; color: #5B168B; border: 1px solid #B99BE8; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 119
+Line       : QPushButton#alarmSecondary:hover { background: #F5F3FF; border-color: #7C3AED; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 134
+Line       :     color: #5B168B;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 163
+Line       :     selection-background-color: #6D2FA0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 173
+Line       :     color: #5B168B;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 179
+Line       :     border-color: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 182
+Line       :     background: #6D2FA0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 184
+Line       :     border-color: #6D2FA0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 187
+Line       :     background: #5B168B;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 188
+Line       :     border-color: #5B168B;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\alarm_center_page.py
+LineNumber : 237
+Line       :         title_label.setStyleSheet("font:800 15px 'Segoe UI'; color:#5B168B;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 809
+Line       :                 background-color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 811
+Line       :                 border: 1px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 1426
+Line       :                 background-color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 1428
+Line       :                 border: 1px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 1433
+Line       :             QPushButton:hover { background-color: #571c86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 1434
+Line       :             QPushButton:pressed { background-color: #571c86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 2190
+Line       :                 background-color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\annotation_tool.py
+LineNumber : 2192
+Line       :                 border: 1px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\axis_status_page.py
+LineNumber : 73
+Line       :                 background:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\axis_status_page.py
+LineNumber : 226
+Line       :                 background:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\barcode_recall_page.py
+LineNumber : 75
+Line       : QLabel#cardValue { font:800 21px 'Segoe UI'; color:#571C86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\barcode_recall_page.py
+LineNumber : 88
+Line       : QLineEdit#barcodeInput:focus { border:2px solid #571C86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\barcode_recall_page.py
+LineNumber : 93
+Line       : QPushButton#primaryButton { background:#571C86; color:#FFFFFF; border:none; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\barcode_recall_page.py
+LineNumber : 111
+Line       : QTabBar::tab:selected { background:#571C86; color:#FFFFFF; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\barcode_recall_page.py
+LineNumber : 869
+Line       :         color = "#027A48" if result == "ACCEPT" else "#B42318" if result == "REJECT" else "#571C86"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 82
+Line       :             arrow_color = QColor("#6d2fa0")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 150
+Line       :         background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 152
+Line       :         border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 161
+Line       :         background: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 162
+Line       :         border-color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 171
+Line       :         color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 199
+Line       :     palette.setColor(QPalette.Button, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 201
+Line       :     palette.setColor(QPalette.Highlight, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1000
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1024
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1039
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1063
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1823
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1837
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1842
+Line       :                 color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1852
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1860
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1870
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1892
+Line       :                 border-left: 3px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1907
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1930
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1949
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1951
+Line       :                 border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1956
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1984
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 1985
+Line       :                 border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2028
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2041
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 2057
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 3158
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab.py
+LineNumber : 3166
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 77
+Line       :             arrow_color = QColor("#6d2fa0")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 145
+Line       :         background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 147
+Line       :         border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 156
+Line       :         background: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 157
+Line       :         border-color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 166
+Line       :         color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 194
+Line       :     palette.setColor(QPalette.Button, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 196
+Line       :     palette.setColor(QPalette.Highlight, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1009
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1033
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1048
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1072
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1748
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1762
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1767
+Line       :                 color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1777
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1785
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1795
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1817
+Line       :                 border-left: 3px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1832
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1855
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1874
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1876
+Line       :                 border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1881
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1909
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1910
+Line       :                 border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1953
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1966
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 1982
+Line       :                 selection-background-color: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2884
+Line       :                 color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\capture_settings_tab_12_10.py
+LineNumber : 2892
+Line       :                 background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 147
+Line       :     def __init__(self, title: str, value: str, subtitle: str = "", accent="#571c86", parent=None):
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 329
+Line       :                 selection-background-color: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 335
+Line       :                 border: 1px solid #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 379
+Line       :                 background:#571c86; color:#fff;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 488
+Line       :                 selection-background-color: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 550
+Line       :         self.card_skus = StatCard("SKUs", "0", "Unique SKUs", accent="#8b5cf6")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 766
+Line       :                     background:#571c86; color:#ffffff;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 767
+Line       :                     border:1px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\dashboard.py
+LineNumber : 841
+Line       :                 QPushButton:checked{background:#571c86;color:#fff;border:1px solid #571c86;}
+
+Path       : D:\CEAT_v1.0.0\src\Pages\demo_page.py
+LineNumber : 38
+Line       :                     background:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 84
+Line       :             arrow_color = QColor("#6D28D9")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 159
+Line       :             QPushButton:hover { border-color: #7C3AED; color: #5B21B6; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 298
+Line       :                 background: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 300
+Line       :                 border-color: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 381
+Line       :                 selection-background-color: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 396
+Line       :                 border: 1px solid #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 437
+Line       :                 border-color: #8B5CF6;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 452
+Line       :                 background: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 454
+Line       :                 border-color: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 524
+Line       :                 background: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 525
+Line       :                 border-color: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\device_page.py
+LineNumber : 952
+Line       :                 border: 2px solid #8B5CF6;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\inspection_history_page.py
+LineNumber : 86
+Line       : QLabel#cardValue { font: 800 22px 'Segoe UI'; color: #571C86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\inspection_history_page.py
+LineNumber : 101
+Line       : QPushButton#primaryButton { background: #571C86; color: white; border: none; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\inspection_history_page.py
+LineNumber : 124
+Line       : QTabBar::tab:selected { background: #571C86; color: white; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 134
+Line       :         header.setStyleSheet("QFrame#LabHeader { background:#571C86; border-radius:12px; border:none; }")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 202
+Line       :             "color:#571C86; font:800 12px 'Segoe UI'; border:none; background:transparent;"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 238
+Line       :                 selection-background-color:#EEE2FA; selection-color:#571C86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 283
+Line       :         cam_title.setStyleSheet("font:800 13px 'Segoe UI'; color:#571C86; background:transparent; border:none;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 378
+Line       :         self.save_camera_btn.setStyleSheet("QPushButton {background:#571C86;color:white;border:none;border-radius:7px;padding:0 17px;font:700 11px 'Segoe UI';} QPushButton:hover 
+             {background:#7229AA;}")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 410
+Line       :             QPushButton#LabBrowseCapture {background:#FFFFFF;color:#5B168B;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 438
+Line       :         log_title.setStyleSheet("font:800 12px 'Segoe UI';color:#571C86;border:none;background:transparent;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\lab_camera_mode_page.py
+LineNumber : 476
+Line       :             (self.open_output_btn, "#571C86", "#6B2AA3"),
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 59
+Line       : PURPLE = "#6d2fa0"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 60
+Line       : PURPLE_DARK = "#5b168b"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 172
+Line       :         background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 174
+Line       :         border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 183
+Line       :         background: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 184
+Line       :         border-color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 193
+Line       :         color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 221
+Line       :     palette.setColor(QPalette.Button, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab.py
+LineNumber : 223
+Line       :     palette.setColor(QPalette.Highlight, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 49
+Line       : PURPLE = "#6d2fa0"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 50
+Line       : PURPLE_DARK = "#5b168b"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 162
+Line       :         background: #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 164
+Line       :         border: 1px solid #6d2fa0;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 173
+Line       :         background: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 174
+Line       :         border-color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 183
+Line       :         color: #5b168b;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 211
+Line       :     palette.setColor(QPalette.Button, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\laser_capture_tab_swamy.py
+LineNumber : 213
+Line       :     palette.setColor(QPalette.Highlight, QColor("#6d2fa0"))
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 246
+Line       :                     background:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 464
+Line       :             "font:800 18px 'Segoe UI'; color:#571c86; background:transparent;"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 481
+Line       :             "font:700 10pt 'Segoe UI'; color:#571c86; background:transparent;"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 534
+Line       :             "QPushButton { background:#ffffff; color:#571c86; "
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 540
+Line       :             "QPushButton { background:#571c86; color:#ffffff; border:none; "
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 691
+Line       :             QHeaderView::section { background:#f2ecf8; color:#571c86; border:none; border-bottom:1px solid #ddd2e8; padding:8px; font:700 10pt 'Segoe UI'; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 694
+Line       :             QPushButton#Primary { background:#571c86; color:white; border:none; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 696
+Line       :             QPushButton#Secondary { background:white; color:#571c86; border:1px solid #d7cae7; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 705
+Line       :         title.setStyleSheet("font:800 20px 'Segoe UI'; color:#571c86;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 722
+Line       :         sku_lbl.setStyleSheet("font:800 11pt 'Segoe UI'; color:#571c86;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1243
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1255
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1275
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1311
+Line       :                 selection-color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1325
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1337
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1355
+Line       :                 background: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1373
+Line       :             bg, hover, fg, border = "#571c86", "#6b2aa3", "#ffffff", "none"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 1379
+Line       :             bg, hover, fg, border = "#ffffff", "#faf7fd", "#571c86", "1px solid #d7cae7"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2067
+Line       :             text_color = "#571c86"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2072
+Line       :         bottom_border = "2px solid #571c86" if active else "2px solid transparent"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2088
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2256
+Line       :                     color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2258
+Line       :                     border-bottom: 2px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2272
+Line       :             QPushButton:hover { color: #571c86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 2367
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page.py
+LineNumber : 5499
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 224
+Line       :                     background:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 435
+Line       :             "font:800 18px 'Segoe UI'; color:#571c86; background:transparent;"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 452
+Line       :             "font:700 10pt 'Segoe UI'; color:#571c86; background:transparent;"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 498
+Line       :             "QPushButton { background:#ffffff; color:#571c86; "
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 504
+Line       :             "QPushButton { background:#571c86; color:#ffffff; border:none; "
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 655
+Line       :             QHeaderView::section { background:#f2ecf8; color:#571c86; border:none; border-bottom:1px solid #ddd2e8; padding:8px; font:700 10pt 'Segoe UI'; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 658
+Line       :             QPushButton#Primary { background:#571c86; color:white; border:none; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 660
+Line       :             QPushButton#Secondary { background:white; color:#571c86; border:1px solid #d7cae7; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 669
+Line       :         title.setStyleSheet("font:800 20px 'Segoe UI'; color:#571c86;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 686
+Line       :         sku_lbl.setStyleSheet("font:800 11pt 'Segoe UI'; color:#571c86;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1201
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1213
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1233
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1269
+Line       :                 selection-color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1283
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1295
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1313
+Line       :                 background: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1331
+Line       :             bg, hover, fg, border = "#571c86", "#6b2aa3", "#ffffff", "none"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1337
+Line       :             bg, hover, fg, border = "#ffffff", "#faf7fd", "#571c86", "1px solid #d7cae7"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 1997
+Line       :             text_color = "#571c86"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2002
+Line       :         bottom_border = "2px solid #571c86" if active else "2px solid transparent"
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2018
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2147
+Line       :                     color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2149
+Line       :                     border-bottom: 2px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2163
+Line       :             QPushButton:hover { color: #571c86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 2240
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\new_sku_page_14_10.py
+LineNumber : 5188
+Line       :                 color: #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 122
+Line       :                 background:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 144
+Line       :                 color:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 205
+Line       :                 color:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 219
+Line       :                 color:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 243
+Line       :                 border:2px solid #571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\recipe_management_page.py
+LineNumber : 258
+Line       :                 color:#571c86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\roi_px_mm_tool.py
+LineNumber : 121
+Line       :     border-color: #7c3aed;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 203
+Line       :                 border-color: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 206
+Line       :                 background: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 207
+Line       :                 border-color: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 216
+Line       :                 background: #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 218
+Line       :                 border: 1px solid #6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 247
+Line       :                 border-color: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 281
+Line       :                 background: #7C3AED;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 307
+Line       :         accent.setStyleSheet("background:#6D28D9; border:none; border-radius:2px;")
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 384
+Line       :                 background:#6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\test_mode_page.py
+LineNumber : 462
+Line       :                     color:#6D28D9;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 97
+Line       :     color:#571C86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 109
+Line       :     background:#571C86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 124
+Line       :     color:#571C86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 125
+Line       :     border:1px solid #571C86;
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 158
+Line       : QLineEdit:focus, QComboBox:focus { border:1px solid #571C86; }
+
+Path       : D:\CEAT_v1.0.0\src\Pages\user_management_page.py
+LineNumber : 759
+Line       :                         item.setForeground(QColor("#571C86"))
+
+Path       : D:\CEAT_v1.0.0\src\COMMON\full_hardware_check.py
+LineNumber : 1080
+Line       :         QMessageBox QPushButton { min-width:92px; min-height:32px; border-radius:7px; border:1px solid #6D28D9; background:#6D28D9; color:#FFFFFF; font:700 10px 'Segoe UI'; }
+
+
+

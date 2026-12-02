@@ -1,0 +1,71 @@
+# Python environments
+.conda/
+.venv/
+venv/
+env/
+eyres_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.env
+secrets/
+*.pem
+*.key
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Runtime directories
+/logs/
+/data/
+/output/
+/outputs/
+/captures/
+/runtime/
+/CEAT_Runtime/
+/media/captures/
+/media/output/
+/media/models/
+
+# AI model weights
+*.pt
+*.pth
+*.onnx
+*.engine
+*.ckpt
+*.safetensors
+
+# Backups and temporary files
+_ceat_branding_backup_*/
+_ceat_*_backup*/
+*.bak
+*.backup
+*.tmp
+*.log
+*.zip
+*.7z
+
+# Build files
+/build/
+/dist/
+*.egg-info/
+
+# IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

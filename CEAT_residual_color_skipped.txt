@@ -1,0 +1,52 @@
+src/models/apollo_inference/inference_core.py:140 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:160 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:161 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:162 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:165 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:166 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:3811 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:3857 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:3866 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:3956 inference module intentionally excluded
+src/models/apollo_inference/inference_core.py:4052 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:30 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:32 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:33 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:34 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:36 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:37 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:40 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:41 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:42 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:47 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:48 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:50 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:51 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:53 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:55 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:134 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:327 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:333 inference module intentionally excluded
+src/models/apollo_inference/inference_page.py:400 inference module intentionally excluded
+src/Pages/action_code_plan_page.py:61 not an exact audited style property / already changed
+src/Pages/action_code_plan_page.py:140 not an exact audited style property / already changed
+src/Pages/annotation_tool.py:1236 not an exact audited style property / already changed
+src/Pages/annotation_tool.py:1242 not an exact audited style property / already changed
+src/Pages/annotation_tool.py:1268 not an exact audited style property / already changed
+src/Pages/annotation_tool.py:1273 not an exact audited style property / already changed
+src/Pages/annotation_tool.py:1285 not an exact audited style property / already changed
+src/Pages/axis_status_page.py:289 not an exact audited style property / already changed
+src/Pages/axis_status_page.py:290 not an exact audited style property / already changed
+src/Pages/laser_capture_tab.py:134 not an exact audited style property / already changed
+src/Pages/laser_capture_tab.py:141 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:104 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:201 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:203 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:205 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:754 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:2060 not an exact audited style property / already changed
+src/Pages/new_sku_page.py:2069 not an exact audited style property / already changed
+src/Pages/repeatability_page.py:127 not an exact audited style property / already changed
+src/Pages/repeatability_page.py:243 not an exact audited style property / already changed
+src/Pages/roi_px_mm_tool.py:1128 not an exact audited style property / already changed
+src/Pages/roi_px_mm_tool.py:1137 not an exact audited style property / already changed
